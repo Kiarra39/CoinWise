@@ -1,0 +1,17 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "description": "Salary",
+      "amount": 10000.0,
+      "type": "income"
+    },
+    {
+      "id": 2,
+      "description": "Rent ",
+      "amount": 20000.0,
+      "type": "expense"
+    }
+  ],
+  "transaction_id_counter": 3
+}
